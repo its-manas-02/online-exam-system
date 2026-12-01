@@ -1,7 +1,7 @@
 import express from "express";
 import { addQuiz } from "../controllers/quizController.js";
 import { protect } from "../middleware/auth.js";
-import Topic from "../models/Topic.js";
+import Topic from "../models/topic.js";
 import Quiz from "../models/Quiz.js";
 import Question from "../models/Question.js";
 import Result from "../models/Result.js";
