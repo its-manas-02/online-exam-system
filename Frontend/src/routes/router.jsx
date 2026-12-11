@@ -20,8 +20,8 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     errorElement: <ErrorBoundary />,
     children: [
-      { index: true, element: <Home /> },
-      { path: "home", element: <Home /> },
+      // { index: true, element: <Dashboard /> },
+      { path: "home", element: <Dashboard /> },
 
       { path: "login", element: <Login /> },
       { path: "register", element: <Register /> },
